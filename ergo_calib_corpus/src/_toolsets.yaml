@@ -1,0 +1,218 @@
+# Tool schemas, referenced by `toolset:` in source items. The chat template
+# appends them as JSON at the end of the first system turn.
+#
+# codex: modeled on Codex CLI's shell / apply_patch / update_plan tools.
+# omp:   oh-my-pi tool NAMES are from its docs; the docs publish no parameter
+#        schemas or hashline wire format, so the parameters here are a
+#        plausible stand-in. Replace with the real schema if the user supplies it.
+# rea:   a subset of REA's MCP tools (names and key params from its README and
+#        docs/reference/mcp-contracts.md).
+
+codex:
+  - name: shell
+    description: Runs a shell command and returns its output.
+    parameters:
+      type: object
+      properties:
+        command: {type: array, items: {type: string}, description: The command to execute, as argv.}
+        workdir: {type: string, description: Working directory to run the command in.}
+        timeout_ms: {type: integer, description: Timeout in milliseconds.}
+      required: [command]
+  - name: apply_patch
+    description: "Edits files with a patch in the *** Begin Patch / *** End Patch format (Add File, Update File, Delete File; @@ hunks with -/+/space lines)."
+    parameters:
+      type: object
+      properties:
+        input: {type: string, description: The entire patch.}
+      required: [input]
+  - name: update_plan
+    description: Updates the visible task plan.
+    parameters:
+      type: object
+      properties:
+        explanation: {type: string}
+        plan:
+          type: array
+          items:
+            type: object
+            properties:
+              step: {type: string}
+              status: {type: string, enum: [pending, in_progress, completed]}
+            required: [step, status]
+      required: [plan]
+
+omp:
+  - name: read
+    description: "Read a file, folder, URL-like resource or a slice of one. Selectors: path:50-200, path:50+150, path:-60, path:raw. Text lines come back tagged with hashline anchors for edit."
+    parameters:
+      type: object
+      properties:
+        path: {type: string}
+      required: [path]
+  - name: edit
+    description: Apply hashline edits to a file omp has read. Each edit names anchors from the last read; stale anchors are rejected.
+    parameters:
+      type: object
+      properties:
+        path: {type: string}
+        edits:
+          type: array
+          items:
+            type: object
+            properties:
+              op: {type: string, enum: [replace, insert_after, insert_before, delete]}
+              start: {type: string, description: Anchor of the first line.}
+              end: {type: string, description: Anchor of the last line (replace/delete ranges).}
+              text: {type: string}
+            required: [op, start]
+      required: [path, edits]
+  - name: write
+    description: Create or overwrite a file.
+    parameters:
+      type: object
+      properties:
+        path: {type: string}
+        content: {type: string}
+      required: [path, content]
+  - name: bash
+    description: Run a command in a persistent shell. Default timeout 300 s; append & for a background job.
+    parameters:
+      type: object
+      properties:
+        command: {type: string}
+        timeout: {type: integer}
+      required: [command]
+  - name: grep
+    description: Regex search that respects .gitignore.
+    parameters:
+      type: object
+      properties:
+        pattern: {type: string}
+        path: {type: string}
+        glob: {type: string}
+      required: [pattern]
+  - name: glob
+    description: Find files by name pattern, newest first.
+    parameters:
+      type: object
+      properties:
+        pattern: {type: string}
+      required: [pattern]
+  - name: lsp
+    description: "Language-server queries: diagnostics, definition, references, rename, symbols, code actions."
+    parameters:
+      type: object
+      properties:
+        action: {type: string, enum: [diagnostics, definition, references, rename, symbols, code_actions]}
+        path: {type: string}
+        line: {type: integer}
+        symbol: {type: string}
+        new_name: {type: string}
+      required: [action]
+  - name: todo
+    description: Keep a visible task list for multi-step work.
+    parameters:
+      type: object
+      properties:
+        items:
+          type: array
+          items:
+            type: object
+            properties:
+              text: {type: string}
+              done: {type: boolean}
+      required: [items]
+  - name: task
+    description: Run a subagent (task, scout, reviewer) on a self-contained job and return its report.
+    parameters:
+      type: object
+      properties:
+        agent: {type: string, enum: [task, scout, reviewer]}
+        prompt: {type: string}
+      required: [agent, prompt]
+
+rea:
+  - name: open_binary
+    description: Open an executable or bundle for analysis.
+    parameters:
+      type: object
+      properties:
+        path: {type: string}
+        provider_id: {type: string, description: "Concrete provider (ghidra, ida, hopper) or auto."}
+      required: [path]
+  - name: binary_session
+    description: Report open state, target identity, capabilities and provider candidates.
+    parameters:
+      type: object
+      properties:
+        detail: {type: string, enum: [summary, complete]}
+  - name: list_segments
+    description: Memory segments of the open target.
+    parameters: {type: object, properties: {}}
+  - name: search_strings
+    description: Search defined strings.
+    parameters:
+      type: object
+      properties:
+        query: {type: string}
+        limit: {type: integer}
+      required: [query]
+  - name: xrefs
+    description: References to or from an address.
+    parameters:
+      type: object
+      properties:
+        address: {type: string}
+        direction: {type: string, enum: [to, from]}
+        detail: {type: string, enum: [summary, complete]}
+      required: [address]
+  - name: analyze_function
+    description: Function dossier with pseudocode, callers, callees and references.
+    parameters:
+      type: object
+      properties:
+        address: {type: string}
+        detail: {type: string, enum: [summary, complete]}
+      required: [address]
+  - name: procedure_assembly
+    description: Disassembly of a procedure.
+    parameters:
+      type: object
+      properties:
+        address: {type: string}
+      required: [address]
+  - name: get_call_graph
+    description: Call graph around a procedure.
+    parameters:
+      type: object
+      properties:
+        procedure_address: {type: string}
+        mode: {type: string, enum: [forward, backward]}
+        max_depth: {type: integer}
+      required: [procedure_address]
+  - name: search_bytes
+    description: Byte pattern search with optional mask.
+    parameters:
+      type: object
+      properties:
+        pattern: {type: string}
+        mask: {type: string}
+      required: [pattern]
+  - name: read_bytes
+    description: Read initialized memory.
+    parameters:
+      type: object
+      properties:
+        address: {type: string}
+        length: {type: integer}
+      required: [address, length]
+  - name: inspect_artifact
+    description: Inventory a container or firmware image (headers, entropy, embedded files).
+    parameters:
+      type: object
+      properties:
+        path: {type: string}
+      required: [path]
+  - name: close_binary
+    description: Release the engine; keeps Evidence.
+    parameters: {type: object, properties: {}}

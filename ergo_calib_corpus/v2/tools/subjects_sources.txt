@@ -1,0 +1,148 @@
+movies|history|History of film;Silent film;Sound film;Classical Hollywood cinema;New Hollywood;French New Wave;New German Cinema;Cinema of Japan;Cinema of India
+movies|production|Filmmaking;Film editing;Cinematography;Film score;Production designer;Film producer;Film director;Film crew;Screenplay
+movies|genres|Western (genre);Musical film;Romantic comedy;Documentary film;Animated film;Film noir;Coming-of-age story;Screwball comedy;Road movie
+movies|classic-films|Casablanca (film);Singin' in the Rain;The Wizard of Oz (1939 film);Citizen Kane;Bicycle Thieves;Tokyo Story;The Apartment;Sunset Boulevard (film)
+movies|reception|Film criticism;Film festival;Cannes Film Festival;Academy Awards;British Academy Film Awards;Film preservation;Film distribution;Blockbuster (entertainment)
+tv|history|History of television;Golden Age of Television;Television in the United States;Television in the United Kingdom;Public broadcasting;Digital terrestrial television;Streaming television
+tv|production|Television program;Television studio;Television director;Showrunner;Television pilot;Multi-camera setup;Single-camera setup;Episode;Television comedy
+tv|formats|Sitcom;Soap opera;Telenovela;Limited series;Reality television;Game show;Talk show;Sketch comedy;Anthology series;Costume drama
+tv|series|I Love Lucy;The Mary Tyler Moore Show;Friends;Seinfeld;The Office (British TV series);The Good Place;The Golden Girls;The Simpsons;Mister Rogers' Neighborhood;Planet Earth (2006 TV series)
+tv|programming|Broadcast programming;Syndication;Television ratings;Television advertisement;Television network;Primetime Emmy Awards;PBS;BBC Television;Television documentary
+sports|team-sports|Association football;Basketball;Cricket;Baseball;Volleyball;Rugby union;Ice hockey;Field hockey;Softball;Ultimate (sport)
+sports|individual-sports|Tennis;Badminton;Table tennis;Figure skating;Speed skating;Gymnastics;Golf;Swimming (sport);Cycling;Sport climbing
+sports|competition|Olympic Games;Paralympic Games;FIFA World Cup;Commonwealth Games;Tour de France;The Championships, Wimbledon;Boston Marathon;Summer Olympic Games
+sports|athletics|Track and field;Long jump;High jump;Marathon;Racewalking;Cross country running;Artistic gymnastics;Rhythmic gymnastics;Rowing (sport)
+sports|institutions|Sports journalism;Sportsmanship;Sports league;Sports officiating;Sports governing body;College athletics;Women's sports;Sport in Canada;Sports broadcasting
+astrology|traditions|Astrology;History of astrology;Western astrology;Hellenistic astrology;Babylonian astrology;Medieval astrology;Renaissance astrology;Cultural influence of astrology
+astrology|systems|Chinese astrology;Chinese zodiac;Indian astrology;Tibetan astrology;Mayan calendar;Japanese zodiac;Four Pillars of Destiny;Mundane astrology;Electional astrology
+astrology|concepts|Zodiac;Horoscope;Astrological sign;House (astrology);Astrological aspect;Planets in astrology;Astrological symbols;Domicile (astrology);Ascendant;Natal astrology
+astrology|signs|Aries (astrology);Taurus (astrology);Gemini (astrology);Cancer (astrology);Leo (astrology);Virgo (astrology);Libra (astrology);Scorpio (astrology);Sagittarius (astrology);Capricorn (astrology);Aquarius (astrology);Pisces (astrology)
+astrology|historical-texts|Tetrabiblos;Ptolemy;Vettius Valens;William Lilly;Alan Leo;Johannes Kepler;Nicholas Culpeper;Girolamo Cardano;Mashallah ibn Athari;Abu Ma'shar al-Balkhi
+astrology|time-and-culture|Ecliptic;Astral religion;Planetary hours;Retrograde and prograde motion;Age of Aquarius;Astrological age;Relationship astrology;Astrology and science;Carlson's astrology experiment;Barnum effect;History of astronomy
+fashion|industry|Fashion;Fashion design;Fashion journalism;Fashion week;Haute couture;Ready-to-wear;Costume design;Fashion show;Slow fashion;Sustainable fashion
+fashion|history|History of fashion design;History of Western fashion;1920s in Western fashion;1950s in Western fashion;1970s in fashion;1980s in fashion;1990s in fashion;Victorian fashion;Edwardian fashion
+fashion|designers|Coco Chanel;Elsa Schiaparelli;Christian Dior;Cristóbal Balenciaga;Vivienne Westwood;Issey Miyake;Rei Kawakubo;Mary Quant;Paul Poiret
+fashion|garments|Dress;Suit;T-shirt;Blue jeans;Kimono;Sari;Tweed;Sweater;Sneakers;Fashion accessory;Hat
+fashion|construction|Tailor;Pattern (sewing);Dressmaker;Embroidery;Knitwear;Millinery;Textile design;Hand-sewing needles;Hem;Seam (sewing)
+beauty|cosmetics|Cosmetics;History of cosmetics;Face powder;Lipstick;Mascara;Eyeshadow;Eyeliner;Rouge (cosmetics);Foundation (cosmetics);Concealer;Makeup brush;Make-up artist
+beauty|hair|Hairstyle;Hair coloring;Hairdresser;Barber;Shampoo;Hair conditioner;Hair care;Bangs (hair);Bob cut;Perm (hairstyle);Braid;Afro
+beauty|personal-care|Skin care;Moisturizer;Facial;Manicure;Pedicure;Nail polish;Soap;Bathing;Body powder;Shaving;Massage
+beauty|perfume|Perfume;History of perfume;Aromachology;Fragrance wheel;Olfaction;Eau de Cologne;Eau de toilette;Agarwood;Attar (perfume);Ambergris;Sandalwood;Jasmine
+beauty|aesthetics|Beauty;Body image;Beauty salon;Beauty pageant;History of hair removal;Beauty culture;Color analysis (art);Human skin color;History of bathing;History of wigs;Personal grooming
+fiction|form|Fiction;Novel;Short story;Novella;Narrative;Narrative structure;Character (arts);Point of view (literature);Unreliable narrator;Narration
+fiction|traditions|Gothic fiction;Historical fiction;Literary fiction;Children's literature;Speculative fiction;Detective fiction;Science fiction;Fantasy literature;Magical realism
+fiction|reception|Literary criticism;Novel of manners;Epistolary novel;Bildungsroman;Picaresque novel;Literary modernism;Literary realism;Stream of consciousness (narrative mode)
+cooking|technique|Cooking;Baking;Roasting;Grilling;Braising;Steaming;Boiling;Sautéing;Stir frying;Slow cooker;Kitchen stove
+cooking|bread-and-pastry|Bread;Sourdough;Flatbread;Croissant;Puff pastry;Pasta;Pizza;Pie;Pancake;Dumpling;Tortilla;Cake
+cooking|regional-cuisine|Italian cuisine;Mexican cuisine;Indian cuisine;Japanese cuisine;Korean cuisine;Turkish cuisine;French cuisine;Ethiopian cuisine;Brazilian cuisine;Thai cuisine;Vietnamese cuisine
+cooking|ingredients|Culinary herb;Spice;Food oil;Olive oil;Vinegar;Rice;Wheat flour;Milk;Butter;Cheese;Legume;Vegetable
+cooking|food-culture|Cookbook;Meal;Breakfast;Brunch;Dinner;Dessert;Food presentation;Sauce;Salad;Sandwich;Buffet;Street food
+travel|destinations|Tourism in France;Tourism in Japan;Tourism in Thailand;Tourism in Brazil;Tourism in Italy;Tourism in Mexico;Tourism in Iceland;Tourism in Canada;Tourism in New Zealand
+travel|transport|Rail travel;Passenger rail terminology;Transit pass;Airport terminal;Airport bus;Travel class;Cruise ship;Bicycle touring;Backpacking (travel);Road trip;Hostel
+travel|tourism|Tourism;Ecotourism;Cultural tourism;Heritage tourism;Adventure travel;Travel guide;Travel literature;Package tour;Visitor center;Destination marketing organization
+travel|places|National park;World Heritage Site;Scenic route;Resort town;Seaside resort;Tourist attraction;Observation deck;Convention center;Ski resort;Walking tour
+finance|markets|Finance;Financial market;Stock exchange;Stock market index;Bond market;Mutual fund;Exchange-traded fund;Money market;Capital market;Dividend;Investment fund
+finance|corporate|Corporate finance;Capital budgeting;Working capital;Cash flow;Cost of capital;Valuation (finance);Discounted cash flow;Venture capital;Private equity;Initial public offering
+finance|personal|Personal finance;Budget;Savings account;Retirement planning;Individual retirement account;Index fund;Asset allocation;Compound interest;Tax-advantaged account;Consumer debt
+finance|risk|Financial risk;Diversification (finance);Credit risk;Market risk;Interest rate risk;Investment management;Modern portfolio theory;Capital asset pricing model;Yield curve;Inflation
+insurance|products|Insurance;Life insurance;Health insurance;Property insurance;Liability insurance;Vehicle insurance;Home insurance;Disability insurance;Travel insurance;Business interruption insurance;Pet insurance
+insurance|markets|Reinsurance;Insurance broker;Insurance agent;Underwriting;Actuarial science;Actuary;Lloyd's of London;Insurance in the United States;Insurance in the United Kingdom;National Association of Insurance Commissioners
+insurance|contracts|Insurance policy;Deductible;Copayment;Coinsurance;Insurance premium;Insurable interest;Risk pool;No-claims bonus;Indemnity;Subrogation;Loss ratio;Combined ratio
+insurance|social-systems|Social insurance;National health insurance;Universal health care;Medicare (United States);Medicaid;Workers' compensation;Unemployment benefits;Pension;National Insurance
+insurance|history|History of insurance;Mutual insurance;Captive insurance;Microinsurance;Protection and indemnity insurance;Parametric insurance;Title insurance;Renters' insurance;Insurance patent;Insurance regulatory law
+accounting|fundamentals|Accounting;Bookkeeping;Double-entry bookkeeping;General ledger;Debits and credits;Chart of accounts;Accounting equation;Accrual;Matching principle;Trial balance
+accounting|financial-statements|Financial accounting;Balance sheet;Income statement;Cash flow statement;Statement of changes in equity;Financial statement;Inventory valuation;Depreciation;Amortization (accounting);Accounts receivable;Accounts payable
+accounting|managerial|Management accounting;Cost accounting;Activity-based costing;Standard cost accounting;Lean accounting;Break-even (economics);Cost of goods sold;Contribution margin;Variance analysis
+accounting|audit-and-standards|Audit;Financial audit;Auditor's report;Internal audit;International Financial Reporting Standards;Generally Accepted Accounting Principles (United States);International Accounting Standards Board;Materiality (auditing);Revenue recognition
+accounting|history-and-practice|History of accounting;Luca Pacioli;Chartered accountant;Certified Public Accountant;Big Four accounting firms;Fund accounting;Governmental accounting;Tax accounting in the United States;International Federation of Accountants
+medicine|clinical-work|Medicine;Primary care;Family medicine;Internal medicine;Preventive healthcare;Medical diagnosis;Physical examination;Medical record;Patient safety;Informed consent;Evidence-based medicine
+medicine|rehabilitation|Physical therapy;Occupational therapy;Physical medicine and rehabilitation;Speech–language pathology;Orthotics;Prosthesis;Audiology;Chiropractic;Podiatry
+medicine|noninfectious-conditions|Osteoarthritis;Osteoporosis;Scoliosis;Cataract;Glaucoma;Myopia;Presbyopia;Migraine;Tinnitus;Sleep apnea;Type 2 diabetes
+medicine|healthcare|Health care;Health professional;Nursing;Hospital;Ambulatory care;Palliative care;Medical education;Medical specialty;History of medicine;Public health;Health literacy
+medicine|imaging|Medical imaging;Magnetic resonance imaging;Ultrasound;Radiography;Computed tomography;Mammography;Echocardiography;Ophthalmology;Optometry;Medical ultrasound
+law|common-law|Law;Common law;Civil law (legal system);Precedent;Legal interpretation;Stare decisis;Rule of law;Equity (law);Statutory interpretation
+law|civil-law|Contract;Tort;Property law;Trust law;Landlord–tenant law;Consumer protection;Family law;Copyright;Patent;Trademark;Administrative law
+law|civil-procedure|Civil procedure;Jurisdiction;Standing (law);Declaratory judgment;Summary judgment;Discovery (law);Class action;Arbitration;Mediation;Civil law notary
+law|institutions|Court;Judge;Jury;Supreme Court of the United States;Supreme Court of the United Kingdom;International Court of Justice;Federal judiciary of the United States;Legal education;Legal aid
+law|rights|Constitutional law;Human rights;Civil and political rights;Freedom of speech;Freedom of information;Equal protection;Due process;Freedom of association;Public interest law
+marketing|strategy|Marketing;Marketing strategy;Market segmentation;Target market;Positioning (marketing);Marketing mix;Market research;Marketing management;Consumer behaviour;Product differentiation
+marketing|branding|Brand;Brand management;Corporate identity;Brand equity;Personal branding;Rebranding;Brand loyalty;Brand architecture;Point of difference;Trademark distinctiveness
+marketing|channels|Advertising;Digital marketing;Direct marketing;Content marketing;Influencer marketing;Online advertising;Search engine marketing;Email marketing;Social media marketing;Display advertising
+marketing|retail|Retail marketing;Merchandising;Point of sale;Trade promotion (marketing);Visual merchandising;Sales promotion;Customer relationship management;Retail pricing;Loyalty program;Product placement
+marketing|measurement|Marketing research;Marketing effectiveness;Marketing attribution;Customer lifetime value;Net promoter score;Conversion marketing;A/B testing;Customer satisfaction;Sales process engineering
+dating|relationships|Dating;Courtship;Romance (love);Intimate relationship;Interpersonal relationship;Companionate love;Passionate love;Commitment (relationship);Attachment in adults;Interpersonal attraction
+dating|customs|Matchmaking;Online dating;Speed dating;Blind date;Double date;Cohabitation;Engagement;Wedding;Marriage proposal;Monogamy;Marriage
+dating|social-science|Love;Triangular theory of love;Social penetration theory;Reciprocal liking;Propinquity;Self-disclosure;Social exchange theory;Relationship maintenance;Attachment theory;Jealousy;Friendship
+dating|life-courses|Interpersonal communication;Nonverbal communication;Long-distance relationship;Interfaith marriage;Intercultural communication;Marriage in modern China;Cohabitation in the United States;Romance novel;Valentine's Day;Wedding traditions and customs
+gardening|practice|Gardening;History of gardening;Organic horticulture;Raised-bed gardening;Container garden;Square foot gardening;Community gardening;Kitchen garden;Greenhouse;Allotment (gardening)
+gardening|landscape|Garden design;Landscape design;Landscape architecture;Landscape gardening;Cottage garden;English landscape garden;Japanese garden;French formal garden;Botanical garden;Rock garden
+gardening|horticulture|Horticulture;Fruit tree pruning;Grafting;Plant propagation;Compost;Mulch;Potting soil;Vermicompost;Watering can;Pruning
+gardening|garden-plants|Rose;Tulip;Dahlia;Hydrangea;Peony;Marigold;Garden strawberry;Lavandula;Iris (plant);Hemerocallis;Zinnia;Narcissus (plant)
+religion|traditions|Religion;Christianity;Islam;Hinduism;Buddhism;Judaism;Sikhism;Jainism;Taoism;Shinto;Baháʼí Faith;Zoroastrianism
+religion|practices|Prayer;Worship;Religious festival;Pilgrimage;Monasticism;Religious music;Religious fasting;Meditation;Religious experience;Liturgy;Sacred architecture
+religion|history|History of religion;History of Christianity;History of Buddhism;History of Hinduism;History of Judaism;Religion in ancient Rome;Ancient Greek religion;Ancient Egyptian religion
+religion|ideas|Theology;Comparative religion;Philosophy of religion;Divinity;Monotheism;Polytheism;Animism;Secularism;Religious pluralism;Religious studies
+politics|institutions|Politics;Political system;State (polity);Government;Parliament;Legislature;Head of state;Cabinet (government);Federalism;Local government;Political party
+politics|democracy|Democracy;Representative democracy;Direct democracy;Deliberative democracy;Election;Electoral system;Proportional representation;Single transferable vote;Voting;Political campaign
+politics|ideas|Political philosophy;Conservatism;Liberalism;Social democracy;Environmental politics;Centrism;Republicanism;Communitarianism;Progressivism
+politics|civics|Political science;Public policy;Civil society;Public administration;Civic engagement;Political participation;Public opinion;Referendum;Political culture;Public consultation
+music|form-and-theory|Music;Music theory;Music notation;Harmony;Melody;Rhythm;Musical form;Counterpoint;Musical composition;Song;Chord (music);Tempo
+music|genres|Jazz;Blues;Classical music;Folk music;Rock music;Pop music;Electronic music;Soul music;Reggae;Country music;Hip hop music
+music|instruments|Piano;Violin;Guitar;Trumpet;Clarinet;Flute;Cello;Saxophone;Harp;Trombone;Drum kit
+music|performance|Orchestra;Choir;Opera;Musical theatre;Chamber music;Conducting;Record producer;Sound recording and reproduction;Concert;Singing
+architecture|styles|Architecture;Architectural style;Classical architecture;Gothic architecture;Renaissance architecture;Baroque architecture;Neoclassical architecture;Art Nouveau architecture;Modern architecture;Brutalist architecture
+architecture|building-types|Library architecture;Theater (structure);Museum architecture;Skyscraper;Apartment;Townhouse;Bungalow;Courthouse;Cathedral architecture;Train station
+architecture|design|Architectural drawing;Architectural plan;Architectural model;Architectural acoustics;Daylighting;Sustainable architecture;Vernacular architecture;Interior architecture;Accessibility;Architectural conservation
+architecture|designers|Frank Lloyd Wright;Le Corbusier;Zaha Hadid;Lina Bo Bardi;Antoni Gaudí;Louis Sullivan;Alvar Aalto;Walter Gropius;Mies van der Rohe
+visual_art|media|Painting;Drawing;Sculpture;Printmaking;Watercolor painting;Oil painting;Collage;Mosaic;Fresco;Installation art;Ceramic art
+visual_art|movements|Impressionism;Post-Impressionism;Cubism;Surrealism;Realism (art movement);Abstract expressionism;Pop art;Romanticism;Symbolism (arts);Pre-Raphaelite Brotherhood
+visual_art|history|History of art;Western art history;Chinese art;Japanese art;African art;Indian art;Islamic art;Renaissance art;Baroque art
+visual_art|practice|Visual arts;Art exhibition;Art museum;Art criticism;Art dealer;Conservation and restoration of paintings;Composition (visual arts);Perspective (graphical);Color theory;Art history
+photography|fundamentals|Photography;History of photography;Camera;Photographic film;Digital photography;Exposure (photography);Aperture;Shutter speed;Depth of field;Photographic lens;Color photography
+photography|practice|Portrait photography;Street photography;Landscape photography;Wildlife photography;Architectural photography;Nature photography;Fine-art photography;Documentary photography;Fashion photography;Photojournalism
+photography|formats-and-techniques|Daguerreotype;Calotype;Cyanotype;Instant camera;Large format;Medium format;35 mm format;Darkroom;Photographic printing;Film speed
+photography|photographers|Ansel Adams;Julia Margaret Cameron;Dorothea Lange;Henri Cartier-Bresson;Cindy Sherman;Gordon Parks;Berenice Abbott;Edward Weston;Walker Evans;Edward Steichen
+education|instruction|Education;Teaching method;Pedagogy;Curriculum;Instructional design;Inquiry-based learning;Project-based learning;Experiential learning;Cooperative learning;Montessori education
+education|institutions|School;Primary education;Secondary education;Higher education;University;Community college;Preschool;Vocational education;Special education;Adult education
+education|assessment|Educational assessment;Formative assessment;Summative assessment;Standardized test;Grading in education;Rubric (academic);Educational measurement;Learning analytics;School leaving qualification
+education|policy-history|History of education;Educational equity;Compulsory education;Homeschooling;Open educational resources;Distance education;School voucher;Educational technology;Education policy;Educational psychology
+linguistics|structure|Linguistics;Phonetics;Phonology;Morphology (linguistics);Syntax;Semantics;Pragmatics;Grammar;Syllable;Word order;Grammatical case
+linguistics|social|Sociolinguistics;Dialect;Register (sociolinguistics);Code-switching;Language ideology;Language policy;Language shift;Language revitalization;Language contact;Bilingualism
+linguistics|change|Historical linguistics;Comparative method;Sound change;Grammaticalization;Language family;Linguistic typology;Creole language;Pidgin;Etymology;Semantic change
+linguistics|writing-and-learning|Writing system;Alphabet;Abjad;Abugida;Syllabary;Orthography;Language acquisition;Second-language acquisition;Psycholinguistics;Applied linguistics
+literary_history|periods|History of literature;English literature;American literature;French literature;Russian literature;Latin American literature;Chinese literature;African literature;Japanese literature
+literary_history|poetry|Poetry;Sonnet;Epic poetry;Lyric poetry;Haiku;Free verse;Blank verse;Ode;Pastoral;Elegy;Meter (poetry)
+literary_history|drama|Drama;Play (theatre);Tragedy;Comedy (drama);History of theatre;Elizabethan theatre;Restoration comedy;French neoclassical theatre;Well-made play;Theatre of the Absurd
+literary_history|institutions|Publishing;Literary magazine;Literary society;Book;History of books;Printing press;Literary canon;Book review;Literary award;Translation
+urban_planning|concepts|Urban planning;Urban design;Zoning;Mixed-use development;Smart growth;Transit-oriented development;Walkability;Pedestrian zone;New Urbanism;Garden city movement
+urban_planning|systems|Public transport;Bus rapid transit;Rapid transit;Tram;Cycle infrastructure;Transport planning;Streetscape;Traffic calming;Complete streets;Parking minimums
+urban_planning|public-space|Public space;Urban park;Town square;Main Street;Urbanity;Street furniture;Greenway (landscape);Playground;Community development;Placemaking
+urban_planning|development|City;Urbanization;Urban sprawl;Regional planning;Suburb;Central business district;Gentrification;Urban renewal;Public housing;Housing cooperative;Cohousing
+psychology|cognition|Psychology;Cognitive psychology;Attention;Memory;Working memory;Learning;Perception;Cognitive bias;Decision-making;Problem solving;Executive functions
+psychology|social|Social psychology;Social identity theory;Cognitive dissonance;Social norm;Group dynamics;Conformity;Social influence;Attribution (psychology);Persuasion;Reciprocity (social psychology)
+psychology|development|Developmental psychology;Child development;Play (activity);Theory of mind;Temperament;Adolescence;Adult development;Erikson's stages of psychosocial development;Moral development;Language development
+psychology|schools|History of psychology;Behaviorism;Humanistic psychology;Gestalt psychology;Positive psychology;Personality psychology;Big Five personality traits;Educational psychology;Cultural psychology
+philosophy|methods|Philosophy;Logic;Epistemology;Metaphysics;Ontology;Phenomenology (philosophy);Analytic philosophy;Continental philosophy;Philosophy of language;Philosophy of mind
+philosophy|ethics|Ethics;Virtue ethics;Consequentialism;Deontology;Utilitarianism;Care ethics;Moral realism;Applied ethics;Normative ethics;Metaethics
+philosophy|eras|Ancient Greek philosophy;Medieval philosophy;Early modern philosophy;Age of Enlightenment;German idealism;Existentialism;Pragmatism;Stoicism;Social philosophy
+philosophy|global-traditions|Chinese philosophy;Indian philosophy;African philosophy;Latin American philosophy;Islamic philosophy;Confucianism;Vedanta;Buddhist philosophy;Nyaya;Daoist philosophy
+geography|physical|Geography;Physical geography;Geomorphology;Hydrology;Biogeography;Climatology;Drainage basin;Coastal geography;Glaciology;Mountain range;Plateau
+geography|human|Human geography;Population geography;Cultural geography;Economic geography;Political geography;Urban geography;Rural geography;Environmental geography;Transnationalism;Regional geography
+geography|mapping|Cartography;Map;Map projection;Topographic map;Thematic map;Choropleth map;Atlas;Geographic information system;Latitude;Longitude;Contour line
+geography|regional|Geography of Canada;Geography of Australia;Geography of Japan;Geography of Brazil;Geography of South Africa;Geography of Mexico;Geography of Norway;Geography of India;Geography of Indonesia
+economics|foundations|Economics;Microeconomics;Macroeconomics;Economic equilibrium;Supply and demand;Opportunity cost;Public economics;Behavioral economics;Welfare economics;Economic model
+economics|production|Production (economics);Factors of production;Division of labour;Economies of scale;Productivity;Economic growth;Industrial organization;Labour economics;Human capital;Economic geography
+economics|policy|Monetary policy;Fiscal policy;Gross domestic product;Unemployment;Central bank;Taxation;Progressive tax;Economic development;International trade;Comparative advantage
+economics|schools|History of economic thought;Classical economics;Neoclassical economics;Keynesian economics;Austrian school of economics;Institutional economics;Ecological economics;Development economics;Econometrics
+crafts|fiber|Knitting;Crochet;Quilting;Weaving;Spinning (textiles);Lace;Needlepoint;Embroidery;Cross-stitch;Tapestry;Macramé
+crafts|paper-and-clay|Papermaking;Origami;Scrapbooking;Bookbinding;Pottery;Ceramic glaze;Stoneware;Porcelain;Earthenware;Paper craft
+crafts|wood-and-glass|Woodworking;Carpentry;Woodturning;Marquetry;Intarsia;Joinery;Stained glass;Glassblowing;Fused glass;Basket weaving
+crafts|traditions|Handicraft;Craft;Folk art;Arts and Crafts movement;Studio craft;Sewing;Amigurumi;Hobby;Decorative arts;Textile arts
+dance|traditions|Dance;Ballet;Modern dance;Contemporary dance;Jazz dance;Tap dance;Ballroom dance;Folk dance;Street dance;Latin dance
+dance|styles|Waltz;Tango;Salsa (dance);Swing (dance);Samba (Brazilian dance);Flamenco;Irish dance;Contra dance;Square dance;Line dance
+dance|performance|Choreography;History of dance;Dance education;Ballet technique;Pointe technique;Dance notation;Labanotation;Dance company;Dance costume;Ballet dancer
+dance|global|Bharatanatyam;Kathak;Kathakali;Odissi;Hula;Bhangra (dance);Korean dance;Bon Odori;Chinese dance;Balinese dance
+board_games|classic|Board game;Tabletop game;Chess;Go (game);Backgammon;Checkers;Shogi;Xiangqi;Mahjong;Mancala;Dominoes
+board_games|modern|Eurogame;Abstract strategy game;Cooperative board game;Catan;Carcassonne (board game);Ticket to Ride (board game);Azul (board game);Wingspan (board game);Scrabble;Cluedo
+board_games|traditional|Senet;Royal Game of Ur;Nine men's morris;Hnefatafl;Snakes and ladders;Ludo;Pachisi;Halma;Reversi;Game of the Goose
+board_games|design-and-culture|Game design;Game mechanics;BoardGameGeek;Spiel des Jahres;Board game café;Card game;Trick-taking game;Collectible card game;Contract bridge;Playing card

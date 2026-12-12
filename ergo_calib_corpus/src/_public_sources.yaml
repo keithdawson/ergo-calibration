@@ -1,0 +1,210 @@
+# Public sources pulled by tools/fetch_public.py into src/<domain>/public_*.yaml.
+#
+# kinds:
+#   se:     Stack Exchange top-voted questions with their top answer -> chat rows.
+#           {site, tags: [..], n: questions per tag}. License CC BY-SA.
+#   wiki:   Wikipedia plain-text extracts -> raw rows. {lang, titles: [en titles], max_chars}
+#           Non-English: the en title is mapped through interlanguage links.
+#   github: files from a repo -> raw rows. {repo, ref, license, files: [paths] | dirs: [{dir, glob, n}], max_chars}
+#   url:    plain-text URLs -> raw rows. {urls, license, max_chars, gutenberg: bool}
+
+ghidra:
+  - {kind: se, site: reverseengineering, tags: [ghidra], n: 60}
+  - {kind: se, site: stackoverflow, tags: [ghidra], n: 25}
+  - kind: github
+    repo: NationalSecurityAgency/ghidra
+    ref: master
+    license: Apache-2.0
+    max_chars: 14000
+    dirs:
+      - {dir: Ghidra/Features/Base/ghidra_scripts, glob: "*.java", n: 30}
+      - {dir: Ghidra/Features/Base/ghidra_scripts, glob: "*.py", n: 12}
+      - {dir: Ghidra/Features/PyGhidra/ghidra_scripts, glob: "*.py", n: 2}
+
+rea:
+  - {kind: se, site: reverseengineering, tags: [binary-analysis, file-format, firmware, hardware, protocol, unpacking], n: 20}
+
+lowlevel:
+  - {kind: se, site: reverseengineering, tags: [disassembly, arm, x86, assembly], n: 15}
+  - {kind: se, site: electronics, tags: [microcontroller, stm32, registers, datasheet], n: 15}
+  - {kind: se, site: stackoverflow, tags: [arm, x86-64, assembly], n: 10}
+  - kind: github
+    repo: ARM-software/CMSIS_5
+    ref: develop
+    license: Apache-2.0
+    max_chars: 40000
+    files: [CMSIS/Core/Include/core_cm4.h]
+  - kind: github
+    repo: STMicroelectronics/cmsis_device_f4
+    ref: master
+    license: Apache-2.0
+    max_chars: 50000
+    files: [Include/stm32f407xx.h]
+  - kind: github
+    repo: eliben/pyelftools
+    ref: main
+    license: Unlicense
+    max_chars: 20000
+    files: [elftools/elf/elffile.py, elftools/elf/sections.py]
+
+embedded:
+  - {kind: se, site: electronics, tags: [embedded, rtos, uart, spi, i2c, bootloader], n: 12}
+  - {kind: se, site: stackoverflow, tags: [embedded, freertos, zephyr-rtos, stm32], n: 10}
+  - kind: github
+    repo: FreeRTOS/FreeRTOS-Kernel
+    ref: main
+    license: MIT
+    max_chars: 30000
+    files: [queue.c, timers.c]
+  - kind: github
+    repo: zephyrproject-rtos/zephyr
+    ref: main
+    license: Apache-2.0
+    max_chars: 12000
+    dirs:
+      - {dir: samples/basic/blinky/src, glob: "*.c", n: 2}
+      - {dir: samples/basic/button/src, glob: "*.c", n: 2}
+      - {dir: samples/philosophers/src, glob: "*.c", n: 2}
+      - {dir: samples/synchronization/src, glob: "*.c", n: 2}
+      - {dir: samples/drivers/uart/echo_bot/src, glob: "*.c", n: 2}
+
+cuda_gpu:
+  - {kind: se, site: stackoverflow, tags: [cuda, gpu, nvidia, cuda-streams, gpgpu], n: 20}
+  - kind: github
+    repo: ggml-org/llama.cpp
+    ref: master
+    license: MIT
+    max_chars: 15000
+    dirs:
+      - {dir: ggml/src/ggml-cuda, glob: "*.cu", n: 12}
+
+hdl:
+  - {kind: se, site: electronics, tags: [verilog, vhdl, fpga, systemverilog], n: 18}
+  - {kind: se, site: stackoverflow, tags: [verilog, vhdl, system-verilog], n: 10}
+  - kind: github
+    repo: YosysHQ/picorv32
+    ref: main
+    license: ISC
+    max_chars: 40000
+    files: [picorv32.v]
+  - kind: github
+    repo: alexforencich/verilog-axis
+    ref: master
+    license: MIT
+    max_chars: 15000
+    files: [rtl/axis_fifo.v, rtl/axis_async_fifo.v, rtl/arbiter.v]
+  - kind: github
+    repo: stnolting/neorv32
+    ref: main
+    license: BSD-3-Clause
+    max_chars: 15000
+    files: [rtl/core/neorv32_uart.vhd, rtl/core/neorv32_gpio.vhd, rtl/core/neorv32_fifo.vhd]
+
+physics_sim:
+  - {kind: se, site: scicomp, tags: [monte-carlo, finite-element, cfd, pde, ode, fluid-dynamics], n: 12}
+  - {kind: se, site: physics, tags: [computational-physics, x-rays, radiation], n: 12}
+  - {kind: se, site: stackoverflow, tags: [geant4, openfoam], n: 10}
+  - kind: github
+    repo: openmc-dev/openmc
+    ref: develop
+    license: MIT
+    max_chars: 15000
+    files: [examples/pincell/build_xml.py, examples/assembly/assembly.py, openmc/material.py]
+  - kind: github
+    repo: NanoComp/meep
+    ref: master
+    license: GPL-2.0-or-later
+    max_chars: 12000
+    dirs:
+      - {dir: python/examples, glob: "*.py", n: 8}
+  - kind: github
+    repo: Geant4/geant4
+    ref: master
+    license: Geant4-Software-License
+    max_chars: 12000
+    dirs:
+      - {dir: examples/basic/B1/src, glob: "*.cc", n: 5}
+
+python:
+  - {kind: se, site: stackoverflow, tags: [numpy, scipy, ctypes, multiprocessing, cython, numba], n: 15}
+
+cpp:
+  - {kind: se, site: stackoverflow, tags: [c++, c++20, c, templates, memory-alignment, simd], n: 14}
+  - kind: github
+    repo: fmtlib/fmt
+    ref: master
+    license: MIT
+    max_chars: 25000
+    files: [include/fmt/format.h]
+
+linux_hpc:
+  - {kind: se, site: unix, tags: [bash, systemd, rhel, numa, docker, kernel-modules], n: 12}
+  - {kind: se, site: serverfault, tags: [slurm, nvidia, rocky-linux], n: 10}
+
+dsp_rf:
+  - {kind: se, site: dsp, tags: [fft, filters, sdr, filter-design, modulation, sampling], n: 14}
+  - {kind: se, site: electronics, tags: [rf, antenna], n: 10}
+  - kind: github
+    repo: scipy/scipy
+    ref: main
+    license: BSD-3-Clause
+    max_chars: 30000
+    files: [scipy/signal/_filter_design.py]
+
+tech_writing:
+  - kind: url
+    license: IETF-Trust
+    max_chars: 40000
+    urls:
+      - https://www.rfc-editor.org/rfc/rfc8259.txt
+      - https://www.rfc-editor.org/rfc/rfc1952.txt
+      - https://www.rfc-editor.org/rfc/rfc9293.txt
+
+engineering:
+  - {kind: se, site: engineering, tags: [mechanical-engineering, electrical-engineering, structural-engineering, thermodynamics, control-engineering], n: 12}
+  - {kind: se, site: electronics, tags: [power-supply, pcb-design, op-amp], n: 10}
+
+chemistry:
+  - {kind: se, site: chemistry, tags: [materials, electrochemistry, inorganic-chemistry, safety], n: 10}
+
+lang_keep:
+  - {kind: se, site: ru.stackoverflow, tags: ["c++", python, linux], n: 8}
+  - kind: wiki
+    langs: [zh, ar, ru, fa, ko, fr, de]
+    max_chars: 9000
+    titles: [Reverse engineering, Field-programmable gate array, Monte Carlo method, Graphics processing unit, Microcontroller, Compiler, Finite element method]
+
+contrast_biomed:
+  - {kind: se, site: biology, tags: [genetics, human-biology, cell-biology], n: 12}
+  - {kind: se, site: medicalsciences, tags: [pharmacology, cardiology], n: 10}
+
+contrast_finance:
+  - {kind: se, site: money, tags: [taxes, investing, mortgage, retirement], n: 10}
+  - {kind: se, site: economics, tags: [macroeconomics, monetary-policy], n: 10}
+
+contrast_law:
+  - {kind: se, site: law, tags: [contract-law, criminal-law, copyright, tenant], n: 10}
+
+contrast_sports_ent:
+  - {kind: se, site: sports, tags: [football, basketball, tennis], n: 10}
+  - {kind: se, site: movies, tags: [plot-explanation], n: 15}
+  - {kind: se, site: music, tags: [theory, guitar], n: 8}
+
+contrast_fiction:
+  - {kind: se, site: worldbuilding, tags: [magic, fantasy-races], n: 8}
+  - kind: url
+    license: Public-Domain (Project Gutenberg)
+    gutenberg: true
+    max_chars: 16000
+    urls:
+      - https://www.gutenberg.org/cache/epub/1342/pg1342.txt
+      - https://www.gutenberg.org/cache/epub/1661/pg1661.txt
+      - https://www.gutenberg.org/cache/epub/84/pg84.txt
+      - https://www.gutenberg.org/cache/epub/2701/pg2701.txt
+      - https://www.gutenberg.org/cache/epub/11/pg11.txt
+
+contrast_lang:
+  - kind: wiki
+    langs: [es, ja, hi, pt, it, tr, vi, id]
+    max_chars: 7000
+    titles: [Association football, Cooking, Tourism, History of Rome, Opera, Marriage]

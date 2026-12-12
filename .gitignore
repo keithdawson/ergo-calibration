@@ -1,0 +1,27 @@
+# Generated inputs, caches, traces, checkpoints and local environments
+__pycache__/
+*.py[cod]
+.venv/
+.ruff_cache/
+.env*
+models/
+runs/
+scratch/
+cache/
+*.bin
+*.safetensors
+*.npy
+*.npz
+!results/v1/routes.npz
+*.parquet
+*.jsonl
+*.log
+*.partial
+*.tmp
+ergo_calib_corpus/data/
+ergo_calib_corpus/manifest.json
+ergo_calib_corpus/src/*/
+ergo_calib_corpus/licenses/
+ergo_calib_corpus/v2/pools/
+ergo_calib_corpus/v2/fit/
+ergo_calib_corpus/v2/eval/

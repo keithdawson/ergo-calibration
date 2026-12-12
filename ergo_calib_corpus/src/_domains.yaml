@@ -1,0 +1,35 @@
+# Domain registry for the Ergo calibration/routing corpus.
+# group: keep | protected | contrast
+#   keep      - work domains; experts these route to stay at 3.25 widths
+#   protected - formats every domain depends on; protected regardless of counts
+#   contrast  - demote candidates; tell the routing pass which experts work rarely uses
+# target_tokens: rough budget, measured with Ergo's tokenizer.
+
+ghidra:          {group: keep, target_tokens: 50000, description: "GhidraScript Java/Python, decompiler output, P-code, analysis workflows"}
+rea:             {group: keep, target_tokens: 40000, description: "REA (morluto/rea) MCP agent sessions; general software RE; hardware/firmware RE"}
+omp:             {group: keep, target_tokens: 40000, description: "oh-my-pi (omp) coding-agent sessions: read/edit/bash/lsp/task tool calls"}
+codex:           {group: keep, target_tokens: 50000, description: "Codex agentic coding sessions: shell, apply_patch, diffs, test output"}
+python:          {group: keep, target_tokens: 50000, description: "Python engineering code and Q&A"}
+cpp:             {group: keep, target_tokens: 50000, description: "C and C++ systems/numerics code and Q&A"}
+embedded:        {group: keep, target_tokens: 40000, description: "Embedded applications: RTOS, drivers, bare-metal, build/flash/debug"}
+lowlevel:        {group: keep, target_tokens: 50000, description: "Microcontrollers, disassembly, register maps, datasheets, firmware analysis"}
+cuda_gpu:        {group: keep, target_tokens: 50000, description: "CUDA kernels, profiling, GPU architecture, multi-GPU/NCCL"}
+hdl:             {group: keep, target_tokens: 40000, description: "Verilog/SystemVerilog/VHDL, testbenches, synthesis/timing"}
+physics_sim:     {group: keep, target_tokens: 50000, description: "Radiation/particle MC, CFD/FEA, EM/optics, custom numerical codes and data"}
+linux_hpc:       {group: keep, target_tokens: 30000, description: "Rocky/RHEL admin, bash, containers, airgapped installs, NUMA, build systems"}
+dsp_rf:          {group: keep, target_tokens: 30000, description: "Signal processing, SDR, filters, FFT, RF front ends"}
+tech_writing:    {group: keep, target_tokens: 25000, description: "Test reports, design docs, specs, briefings"}
+engineering:     {group: keep, target_tokens: 30000, description: "General EE/ME/systems engineering, a touch of materials"}
+chemistry:       {group: keep, target_tokens: 15000, description: "Chemistry relevant to engineering: materials, reactions, safety data"}
+lang_keep:       {group: keep, target_tokens: 70000, description: "Technical text and chat in zh, ar, ru, fa, ko, fr, de (~10k each)"}
+
+hardware_ctf:    {group: keep, target_tokens: 30500, description: "RHme board metrology, Intel HEX, Inspector trace files, Google CTF hardware inventories"}
+
+protected_formats: {group: protected, target_tokens: 40000, description: "Chat turns, reasoning blocks, tool-call JSON, refusals, multi-turn structure"}
+
+contrast_biomed:   {group: contrast, target_tokens: 25000, description: "Biology and medicine"}
+contrast_finance:  {group: contrast, target_tokens: 25000, description: "Finance and economics"}
+contrast_law:      {group: contrast, target_tokens: 20000, description: "Law and legal writing"}
+contrast_sports_ent: {group: contrast, target_tokens: 20000, description: "Sports and entertainment"}
+contrast_fiction:  {group: contrast, target_tokens: 25000, description: "Creative fiction and roleplay"}
+contrast_lang:     {group: contrast, target_tokens: 40000, description: "es, ja, hi, pt, it and others (~8k each)"}
