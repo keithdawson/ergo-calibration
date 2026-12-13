@@ -1,4 +1,18 @@
-# Reading the pilot results
+# Reading the routing results
+
+## Long-context study (v2)
+
+The completed run covered 5,500,000 fit tokens, 2,966 rows and 90 domains. The routing audit verified eight distinct expert IDs per token, valid weights and matching domain aggregates in all 63 routed layers. The original pack scored 2.8012 perplexity over 5,497,034 next-token targets on these fit rows. Corpus composition affects perplexity. Comparing that value with the pilot does not measure an improvement in the model.
+
+We applied the pilot's retrospective split and scoring method below to **fit rows only**. Of 1,180,427 tokens on the held-out side, 848,595 came from 38 keep and protected domains. Tool calls account for 8,473 marked tokens there, out of 56,204 across both sides. The other 52 domains are contrast subjects and languages. The retrospective split operates on rows, so related documents can cross it. The 413 separately reserved evaluation rows (877,611 tokens) did not enter routing, selection or scoring. Use those for a future comparison of frozen models.
+
+The [v2 archive](results/v2/routes.npz) follows the pilot schema with 90 domain slots instead of 25. Run `python analyze.py --input results/v2/routes.npz` or `python plot.py --study v2`. The fit baseline and both CSVs are under results/v2.
+
+### I/O handoff
+
+After layer 35 chunk 9, the runner switched from serial state I/O to overlapping host reads and writes. Five completed chunks (324,469 tokens) replayed into separate scratch files matched the original expert IDs, weights and FP32 states exactly. The four warm chunk intervals averaged 6.775 seconds before and 4.567 seconds during replay. This small paired timing check excludes startup and cannot predict whole-run speedup. [Runner details](RECIPES.md#overlap-cpu-state-io)
+
+## Pilot (v1)
 
 ## What the router recorded
 

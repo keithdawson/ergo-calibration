@@ -151,14 +151,21 @@ class StateFile:
                 raise IOError(f"state {'write' if write else 'read'} stalled at {a}+{pos}")
             pos += k
 
-    def read(self, a: int, z: int) -> torch.Tensor:
+    def prefetch(self, a: int, z: int):
         self._io(a, z - a, write=False)
-        return self.buf[: z - a].to(DEV)
 
-    def write(self, a: int, h: torch.Tensor):
-        n = h.shape[0]
-        self.buf[:n].copy_(h)
-        self._io(a, n, write=True)
+    def upload(self, n: int) -> torch.Tensor:
+        return self.buf[:n].to(DEV, non_blocking=False)
+
+    def read(self, a: int, z: int) -> torch.Tensor:
+        self.prefetch(a, z)
+        return self.upload(z - a)
+
+    def stage(self, h: torch.Tensor):
+        self.buf[: h.shape[0]].copy_(h, non_blocking=False)
+
+    def persist(self, a: int, z: int):
+        self._io(a, z - a, write=True)
 
     def write_host(self, a: int, arr: np.ndarray):
         n = arr.shape[0]

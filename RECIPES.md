@@ -65,6 +65,12 @@ For a small test, copy a handful of whole rows to a separate directory and run o
 
 The runner's eval.json scores its **input** corpus. The aggregate script does a retrospective row split on that corpus and requires at least two rows per domain. It does not consume the separate evaluation set. Keep the latter untouched until you freeze model variants and evaluation criteria. For a final evaluation, fix expert choices using fit data only and score both models on identical held-out rows. Do not rerank using evaluation routes.
 
+### Overlap CPU state I/O
+
+The long runner now prefetches the next chunk and persists the previous one while the GPU computes the current chunk. Layer loading and expert reconstruction are unchanged. The two state files have independent pinned buffers, about 2 GiB each at the default chunk size. Blocking GPU transfers on the main thread protect buffer ownership. The writer flushes route arrays and syncs the destination state before updating progress. The final write drains before swapping layer roles.
+
+For a serial comparison add `--sync-io` and use fresh output and state paths. Test several chunks on identical data and compare arrays, throughput and exposed wait times. The wait counters include startup and drain. They exclude host/device copies. The published pilot predates this optimization. Checkpoints fingerprint the runner code, so resume earlier runs with their original scripts.
+
 ## 4. Publish a comparison
 
 Report the commit, weight revision, domain and length mix, token masks, split unit and byte budget. For an actual quant, include teacher KL, tool validity and speed at fixed context and concurrency. Include sample counts and report the worst domain. Share a small aggregate table first and link the command and the failure cases. The [experiment form](.github/ISSUE_TEMPLATE/experiment.md) has a starting template.

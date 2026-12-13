@@ -34,6 +34,37 @@ class Results(unittest.TestCase):
         )
         self.assertAlmostEqual(analyze(path, [256])[0][0]["tool_holdout"], 1)
 
+    def test_long_run(self):
+        folder = root / "v2"
+        path = folder / "routes.npz"
+        manifest = json.loads((folder / "fit.json").read_text())
+        baseline = json.loads((folder / "baseline.json").read_text())
+        self.assertEqual(baseline["_all"]["tokens"], 5497034)
+        with np.load(path, allow_pickle=False) as data:
+            self.assertEqual(
+                set(data.files), {"domains", "keep", "tokens", "mass", "tool_mass", "tool_tokens"}
+            )
+            self.assertEqual(data["mass"].shape, (63, 90, 2, 256))
+            self.assertEqual(data["tool_tokens"].tolist(), [47731, 8473])
+            self.assertEqual(data["tokens"][data["keep"], 1].sum(), 848595)
+            self.assertEqual(data["keep"].sum(), 38)
+            self.assertEqual(data["domains"].tolist(), sorted(manifest["domains"]))
+            for d, counts in zip(data["domains"], data["tokens"]):
+                meta = manifest["domains"][d]
+                self.assertEqual(counts.sum(), meta["tokens"])
+                self.assertEqual(baseline[d]["tokens"], meta["tokens"] - meta["rows"])
+        summary, domains = analyze(path, [32, 64, 96, 128])
+        self.assertAlmostEqual(summary[1]["keep_holdout"], 0.10219416705532561)
+        self.assertAlmostEqual(summary[1]["tool_holdout"], 0.14364158259883714)
+        for name, rows in [("summary", summary), ("domains", domains)]:
+            with (folder / f"{name}.csv").open(encoding="utf8") as f:
+                for actual, expected in zip(rows, csv.DictReader(f), strict=True):
+                    for field, value in actual.items():
+                        if isinstance(value, str):
+                            self.assertEqual(value, expected[field])
+                        else:
+                            self.assertAlmostEqual(value, float(expected[field]), places=10)
+
     def test_manifests(self):
         for split, n in [("fit", 5500000), ("eval", 877611)]:
             m = json.loads((root / "v2" / f"{split}.json").read_text())

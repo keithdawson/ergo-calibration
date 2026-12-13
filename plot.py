@@ -1,5 +1,7 @@
 """Regenerate the portable figure with NumPy and Matplotlib."""
 
+import argparse
+import numpy as np
 import matplotlib
 
 matplotlib.use("Agg")
@@ -8,7 +10,12 @@ from matplotlib.ticker import PercentFormatter
 from analyze import analyze
 from pathlib import Path
 
-root = Path(__file__).resolve().parent / "results/v1"
+parser = argparse.ArgumentParser()
+parser.add_argument("--study", choices=["v1", "v2"], default="v1")
+study = parser.parse_args().study
+root = Path(__file__).resolve().parent / "results" / study
+with np.load(root / "routes.npz", allow_pickle=False) as data:
+    tool_count = int(data["tool_tokens"][1])
 summary, _ = analyze(root / "routes.npz", [32, 64, 96, 128])
 x = [r["tail"] for r in summary]
 fig, ax = plt.subplots(figsize=(10, 5.4))
@@ -25,7 +32,7 @@ fig.text(
 fig.text(
     0.055,
     0.835,
-    "Ergo EXL3 3.25   /   Held-out rows   /   Mean across 63 routed layers",
+    f"Ergo EXL3 3.25   /   {study} retrospective row split   /   Mean across 63 routed layers",
     color="#48616d",
     size=11,
 )
@@ -44,6 +51,8 @@ for field, label, color, offset in [
         lw=2.5,
         color=color,
     )
+    if study == "v2":
+        offset = {"uniform": 0.021, "contrast_holdout": -0.022}.get(field, 0)
     ax.text(
         131,
         y[-1] + offset,
@@ -64,7 +73,7 @@ ax.set_xlabel("Lowest-ranked experts selected per layer (out of 256)", color=ink
 fig.text(
     0.055,
     0.04,
-    "Routing exposure only. No weights changed. Tool calls cover 2,098 held-out tokens including delimiters.",
+    f"Routing exposure only. No weights changed. Tool calls cover {tool_count:,} held-out tokens including delimiters.",
     size=10,
     color=ink,
 )

@@ -5,6 +5,7 @@ import argparse, os, json, hashlib, time
 import numpy as np
 import torch
 import route_pass as rp
+from chunk_io import process_chunks
 from transformers import AutoConfig
 from tokenizers import Tokenizer
 
@@ -37,6 +38,9 @@ def main():
     ap.add_argument("--stop-after-layer", type=int, default=63)
     ap.add_argument("--chunk-tokens", type=int, default=65536)
     ap.add_argument("--attn-tokens", type=int, default=8192)
+    ap.add_argument(
+        "--sync-io", action="store_true", help="Disable CPU read-ahead and write-behind"
+    )
     args = ap.parse_args()
     torch.cuda.set_per_process_memory_fraction(0.80, rp.DEV)
     torch.backends.cuda.matmul.allow_tf32 = False
@@ -55,6 +59,7 @@ def main():
             for f in [
                 Path(__file__),
                 Path(rp.__file__),
+                Path(__file__).with_name("chunk_io.py"),
                 Path(__file__).with_name("exl3_mul1.py"),
                 pack / "config.json",
                 pack / "tokenizer.json",
@@ -141,8 +146,8 @@ def main():
         done = set(progress["chunks_done"])
         if done and progress["cur_layer"] != l:
             raise ValueError(progress)
+        arrays = []
         if layer.sparse:
-            arrays = []
             for ext, dtype in [("idx", np.uint8), ("w", np.float16)]:
                 f = out / "routes" / f"layer-{l:02d}.{ext}.npy"
                 arr = np.lib.format.open_memmap(
@@ -150,29 +155,35 @@ def main():
                 )
                 assert arr.shape == (n, 8) and arr.dtype == dtype
                 arrays.append(arr)
-        for i, p in enumerate(plans):
-            if i in done:
-                continue
-            a, z = p["a"], p["z"]
-            h = src.read(a, z)
-            rp.attention_half(layer, masks, h, rows, p, a)
-            res = rp.ffn_half(layer, h)
+
+        def compute(i, p, h):
+            rp.attention_half(layer, masks, h, rows, p, p["a"])
+            result = rp.ffn_half(layer, h)
             if not torch.isfinite(h).all():
                 raise ValueError((l, i))
-            dst.write(a, h)
-            del h
-            if res is not None:
-                for arr, part in zip(arrays, res):
-                    arr[a:z] = part
-                    arr.flush()
-            dst.sync()
+            return result
+
+        def commit(i):
             done.add(i)
             progress.update(cur_layer=l, chunks_done=sorted(done))
             save(path, progress)
-            torch.cuda.empty_cache()
-            rp.log(
-                f"layer {l} chunk {i + 1}/{len(plans)} elapsed {time.time() - start:.1f}s peak {torch.cuda.max_memory_allocated() / 2**30:.1f} GiB"
-            )
+            rp.log(f"layer {l} chunk {i + 1}/{len(plans)} elapsed {time.time() - start:.1f}s")
+
+        waits = process_chunks(
+            plans,
+            done,
+            src,
+            dst,
+            compute,
+            arrays,
+            commit,
+            overlap=not args.sync_io,
+            release=torch.cuda.empty_cache,
+        )
+        rp.log(
+            f"layer {l} exposed read wait {waits['read']:.2f}s write wait {waits['write']:.2f}s "
+            f"peak {torch.cuda.max_memory_allocated() / 2**30:.1f} GiB"
+        )
         progress.update(layer=l, cur_layer=None, chunks_done=[])
         save(path, progress)
         del layer
