@@ -67,6 +67,8 @@ The [second run](results/v2/fit.json) includes 34 individual contrast subjects, 
 3. Test unchanged and mixed models on matched prompts. Report assistant and tool-call KL separately, plus tool validity, task success, memory and speed.
 4. Separate short and long positions on identical sessions and publish any regressions.
 
+The [tiered EXL3 quantization study](https://github.com/keithdawson/ergo-tiered-exl3-study) follows through on items 1–4 above with a 192-expert BF16 quantization pilot (`2/3` vs `3/2` depth reversal & per-bit marginal gains), full-model spliced KL checks (including a 224-expert same-width union L10 + L40 A/B), equal-byte bit-swap curves, candidate `(63×256)` schedules, and EP4/CPU placement simulations.
+
 The [inference](https://github.com/keithdawson/hyperflare-inference/tree/ergo-tiered-exl3) and [recipe](https://github.com/keithdawson/hyperflare-recipes/tree/ergo-tiered-exl3) branches track runtime integration separately. Their existence does not establish mixed-width kernel support.
 
 [Share a comparison](https://github.com/keithdawson/ergo-calibration/issues/new?template=experiment.md) with your model revision, corpus mix, scoring method and measured trade-offs. Please share aggregates only. Keep model files, raw chats, credentials and per-token traces local.
